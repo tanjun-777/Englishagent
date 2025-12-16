@@ -1,0 +1,9 @@
+{
+  "name": "asyncEvaluateSubmission",
+  "version": "1.0.0",
+  "description": "异步口语评测云函数",
+  "main": "index.js",
+  "dependencies": {
+    "tencentcloud-sdk-nodejs": "^4.0.3"
+  }
+}

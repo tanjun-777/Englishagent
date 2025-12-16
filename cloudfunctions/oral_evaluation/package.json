@@ -1,0 +1,14 @@
+{
+  "name": "oral_evaluation",
+  "version": "1.0.0",
+  "description": "腾讯云口语评测云函数",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "tencentcloud-sdk-nodejs": "^4.0.835"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "oral_evaluation",
+  "runtime": "Nodejs18.15",
+  "timeout": 120,
+  "installDependency": true,
+  "envVariables": {}
+}
